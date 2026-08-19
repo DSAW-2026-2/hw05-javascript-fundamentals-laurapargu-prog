@@ -45,3 +45,6 @@ The pipeline will check:
 - ✅ 2 interactive behaviors, keyboard shortcut, no libraries (reviewed by Claude)
 
 > **Submission rule:** If it is not deployed and public, it cannot be graded.
+
+----Name : Laura Sofia Parra Gutierrez
+----Deployment: https://dsaw-2026-2.github.io/hw05-javascript-fundamentals-laurapargu-prog/
